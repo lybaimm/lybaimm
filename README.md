@@ -26,13 +26,13 @@
 <h2 align="center"><img src="./assets/label-tools.svg" alt="Tools" width="260" height="38"></h2>
 
 <p>
-  <img src="./assets/tools-pop.svg" alt="Figma, VS Code, GitHub, and Antigravity" width="164">
+  <img src="./assets/tools-pop.svg" alt="Figma, VS Code, GitHub, and Antigravity" width="196">
 </p>
 
 <h2 align="center"><img src="./assets/label-activity.svg" alt="GitHub activity" width="260" height="38"></h2>
 
 <a href="https://github.com/lybaimm?tab=overview">
-  <img src="https://streak-stats.demolab.com/?user=lybaimm&amp;theme=transparent&amp;hide_border=true" alt="Aba Ibrahim’s GitHub contribution streak" width="495">
+  <img src="./assets/github-activity.svg" alt="GitHub Activity: total contributions, current streak, and longest streak" width="520">
 </a>
 
 </div>
