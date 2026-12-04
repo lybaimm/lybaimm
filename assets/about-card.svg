@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="570" height="159" viewBox="0 0 570 159" role="img" aria-labelledby="title">
   <title id="title">About Aba Ibrahim</title>
   <defs>
-    <clipPath id="row0"><rect x="20" y="30" width="530" height="23"/></clipPath>
-    <clipPath id="row1"><rect x="20" y="53" width="530" height="23"/></clipPath>
-    <clipPath id="row2"><rect x="20" y="76" width="530" height="23"/></clipPath>
-    <clipPath id="row3"><rect x="20" y="99" width="530" height="23"/></clipPath>
-    <clipPath id="row4"><rect x="20" y="122" width="530" height="23"/></clipPath>
+    <clipPath id="row0"><rect x="20" y="28" width="530" height="23"/></clipPath>
+    <clipPath id="row1"><rect x="20" y="51" width="530" height="23"/></clipPath>
+    <clipPath id="row2"><rect x="20" y="74" width="530" height="23"/></clipPath>
+    <clipPath id="row3"><rect x="20" y="97" width="530" height="23"/></clipPath>
+    <clipPath id="row4"><rect x="20" y="120" width="530" height="23"/></clipPath>
   </defs>
   <style>
     text { fill: #e6eeff; font: 13px Consolas, "Liberation Mono", monospace; }
@@ -19,9 +19,9 @@
   <circle cx="18" cy="10" r="3" fill="#afc3ff"/>
   <circle cx="30" cy="10" r="3" fill="#7699ff"/>
   <circle cx="42" cy="10" r="3" fill="#5179ef"/>
-  <g clip-path="url(#row0)"><text class="reveal" style="--delay:0ms" x="22" y="48"><tspan class="key">name:</tspan><tspan x="126">Aba Ibrahim</tspan></text></g>
-  <g clip-path="url(#row1)"><text class="reveal" style="--delay:190ms" x="22" y="71"><tspan class="key">location:</tspan><tspan x="126">Purwokerto, Indonesia</tspan></text></g>
-  <g clip-path="url(#row2)"><text class="reveal" style="--delay:380ms" x="22" y="94"><tspan class="key">role:</tspan><tspan x="126">Software Engineer</tspan></text></g>
-  <g clip-path="url(#row3)"><text class="reveal" style="--delay:570ms" x="22" y="117"><tspan class="key">design:</tspan><tspan x="126">Motion &amp; Graphics Design</tspan></text></g>
-  <g clip-path="url(#row4)"><text class="reveal" style="--delay:760ms" x="22" y="140"><tspan class="key">work:</tspan><tspan x="126">Web apps for everyday workflows</tspan></text></g>
+  <g clip-path="url(#row0)"><text class="reveal" style="--delay:0ms" x="22" y="46"><tspan class="key">name:</tspan><tspan x="126">Aba Ibrahim</tspan></text></g>
+  <g clip-path="url(#row1)"><text class="reveal" style="--delay:190ms" x="22" y="69"><tspan class="key">location:</tspan><tspan x="126">Purwokerto, Indonesia</tspan></text></g>
+  <g clip-path="url(#row2)"><text class="reveal" style="--delay:380ms" x="22" y="92"><tspan class="key">role:</tspan><tspan x="126">Software Engineer</tspan></text></g>
+  <g clip-path="url(#row3)"><text class="reveal" style="--delay:570ms" x="22" y="115"><tspan class="key">design:</tspan><tspan x="126">Motion &amp; Graphics Design</tspan></text></g>
+  <g clip-path="url(#row4)"><text class="reveal" style="--delay:760ms" x="22" y="138"><tspan class="key">work:</tspan><tspan x="126">Web apps for everyday workflows</tspan></text></g>
 </svg>
