@@ -11,7 +11,7 @@
   <a href="https://www.threads.com/@lybaimm"><img src="./assets/contact-threads.svg" alt="Threads" width="106" height="34"></a>
 </p>
 
-<h2 align="left"><img src="./assets/label-about.svg" alt="About Me" width="170" height="38"></h2>
+<h2 align="center"><img src="./assets/label-about.svg" alt="About Me" width="170" height="38"></h2>
 
 <p>
   <img src="./assets/about-card.svg" alt="Aba Ibrahim from Purwokerto, Indonesia. Software engineer and motion &amp; graphics designer. Builds web apps for everyday workflows." width="570">
