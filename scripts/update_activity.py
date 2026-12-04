@@ -5,7 +5,7 @@ from xml.etree import ElementTree
 from xml.sax.saxutils import escape
 
 FEED = "https://streak-stats.demolab.com/?user=lybaimm&locale=en&date_format=M+j"
-OUTPUT = Path(__file__).resolve().parents[1] / "assets" / "github-activity.svg"
+OUTPUT = Path(__file__).resolve().parents[1] / "assets" / "github-activity-fire.svg"
 
 
 def fetch_activity():
@@ -47,8 +47,8 @@ def counter(value, x):
 
 def flame_ring(x):
     return f'''<g transform="translate({x - 260} 0)">
-<circle cx="260" cy="80" r="44" fill="none" stroke="#ffad2d" stroke-opacity=".23" stroke-width="5"/>
-<circle class="ring" cx="260" cy="80" r="44" pathLength="100" transform="rotate(-90 260 80)" fill="none" stroke="url(#heat)" stroke-width="5" stroke-linecap="round"/>
+<circle cx="260" cy="80" r="44" fill="none" stroke="#ffad2d" stroke-opacity=".38" stroke-width="6"/>
+<circle class="ring" cx="260" cy="80" r="44" pathLength="100" transform="rotate(-90 260 80)" fill="none" stroke="url(#heat)" stroke-width="6" stroke-linecap="round"/>
 <g class="flame">
   <path d="M263 8c1 8 9 12 9 21a12 12 0 1 1-24 0c0-5 3-9 7-12-1 5 1 7 3 8-1-6 3-10 5-17Z" fill="url(#heat)"/>
   <path d="M260 26c2 4 5 6 5 10a5 5 0 1 1-10 0c0-3 2-6 5-10Z" fill="#fff09b"/>

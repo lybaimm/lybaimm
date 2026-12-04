@@ -32,7 +32,7 @@
 <h2 align="center"><img src="./assets/label-activity.svg" alt="GitHub activity" width="260" height="38"></h2>
 
 <a href="https://github.com/lybaimm?tab=overview">
-  <img src="./assets/github-activity.svg" alt="GitHub Activity: total contributions, current streak, and longest streak" width="520">
+  <img src="./assets/github-activity-fire.svg" alt="GitHub Activity: total contributions, current streak, and longest streak" width="520">
 </a>
 
 </div>
