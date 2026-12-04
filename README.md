@@ -5,9 +5,10 @@
 </p>
 
 <p>
+  <a href="mailto:baimmbusiness@gmail.com"><img src="./assets/contact-email.svg" alt="Email" width="86" height="34"></a>
   <a href="https://www.linkedin.com/in/abaibrahim/"><img src="./assets/contact-linkedin.svg" alt="LinkedIn" width="108" height="34"></a>
   <a href="https://www.instagram.com/lybaimm/"><img src="./assets/contact-instagram.svg" alt="Instagram" width="120" height="34"></a>
-  <a href="mailto:baimmbusiness@gmail.com"><img src="./assets/contact-email.svg" alt="Email" width="86" height="34"></a>
+  <a href="https://www.threads.com/@lybaimm"><img src="./assets/contact-threads.svg" alt="Threads" width="106" height="34"></a>
 </p>
 
 <h2 align="left"><img src="./assets/label-about.svg" alt="About Me" width="170" height="38"></h2>
