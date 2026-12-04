@@ -5,19 +5,25 @@
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/abaibrahim/"><img src="./assets/contact-linkedin.svg" alt="LinkedIn" width="85" height="34"></a>
-  <a href="https://www.instagram.com/lybaimm/"><img src="./assets/contact-instagram.svg" alt="Instagram" width="100" height="34"></a>
-  <a href="mailto:baimmbusiness@gmail.com"><img src="./assets/contact-email.svg" alt="Email" width="66" height="34"></a>
+  <a href="https://www.linkedin.com/in/abaibrahim/"><img src="./assets/contact-linkedin.svg" alt="LinkedIn" width="108" height="34"></a>
+  <a href="https://www.instagram.com/lybaimm/"><img src="./assets/contact-instagram.svg" alt="Instagram" width="120" height="34"></a>
+  <a href="mailto:baimmbusiness@gmail.com"><img src="./assets/contact-email.svg" alt="Email" width="86" height="34"></a>
 </p>
 
 <p>
   <img src="./assets/about-card.svg" alt="I’m Aba, a software engineer and motion &amp; graphics designer based in Purwokerto, Indonesia. I build web apps for everyday workflows, from tracking savings to organizing client follow-ups. I also work in motion and visual design." width="570">
 </p>
 
-<h2 align="center"><img src="./assets/label-stack.svg" alt="Stack and tools" width="260" height="38"></h2>
+<h2 align="center"><img src="./assets/label-stack.svg" alt="Stack" width="260" height="38"></h2>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,php,mysql,python,cpp,c,figma,vscode,github&amp;perline=6" alt="HTML, CSS, JavaScript, React, PHP, MySQL, Python, C++, C, Figma, VS Code, and GitHub" width="288">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,php,mysql,python,cpp,c&amp;perline=6" alt="HTML, CSS, JavaScript, React, PHP, MySQL, Python, C++, and C" width="288">
+</p>
+
+<h2 align="center"><img src="./assets/label-tools.svg" alt="Tools" width="260" height="38"></h2>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,vscode,github" alt="Figma, VS Code, and GitHub" height="34">
   <img src="./assets/antigravity-icon.svg" alt="Antigravity" height="34">
 </p>
 
