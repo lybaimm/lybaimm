@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="126" viewBox="0 0 560 126" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-labelledby="title description">
   <title id="title">Aba Ibrahim</title>
   <desc id="description">@lybaimm, Software Engineer and Motion &amp; Graphics Designer.</desc>
   <defs>
-    <clipPath id="handle"><rect width="560" height="29"/></clipPath>
-    <clipPath id="name"><rect y="32" width="560" height="51"/></clipPath>
-    <clipPath id="role"><rect y="89" width="560" height="24"/></clipPath>
+    <clipPath id="handle"><rect width="560" height="22"/></clipPath>
+    <clipPath id="name"><rect y="22" width="560" height="38"/></clipPath>
+    <clipPath id="role"><rect y="63" width="560" height="22"/></clipPath>
   </defs>
   <style>
     text { fill: #1f2328; font-family: "Segoe UI", Arial, sans-serif; }
@@ -20,12 +20,12 @@
     @media (prefers-reduced-motion: reduce) { .reveal { animation: none; } }
   </style>
   <g clip-path="url(#handle)">
-    <text class="reveal handle" style="--rise:30px;--delay:0ms" x="280" y="23" text-anchor="middle" font-size="15" font-weight="600">@lybaimm</text>
+    <text class="reveal handle" style="--rise:24px;--delay:0ms" x="280" y="17" text-anchor="middle" font-size="12" font-weight="600">@lybaimm</text>
   </g>
   <g clip-path="url(#name)">
-    <text class="reveal" style="--rise:56px;--delay:210ms" x="280" y="74" text-anchor="middle" font-size="42" font-weight="700" letter-spacing="-1">Aba Ibrahim</text>
+    <text class="reveal" style="--rise:42px;--delay:210ms" x="280" y="53" text-anchor="middle" font-size="30" font-weight="700" letter-spacing="-1">Aba Ibrahim</text>
   </g>
   <g clip-path="url(#role)">
-    <text class="reveal secondary" style="--rise:27px;--delay:420ms" x="280" y="107" text-anchor="middle" font-size="16">Software Engineer · Motion &amp; Graphics Designer</text>
+    <text class="reveal secondary" style="--rise:24px;--delay:420ms" x="280" y="79" text-anchor="middle" font-size="13">Software Engineer · Motion &amp; Graphics Designer</text>
   </g>
 </svg>

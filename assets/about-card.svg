@@ -8,7 +8,7 @@
     <clipPath id="row4"><rect x="20" y="122" width="530" height="23"/></clipPath>
   </defs>
   <style>
-    text { fill: #e6eeff; font: 16px Consolas, "Liberation Mono", monospace; }
+    text { fill: #e6eeff; font: 13px Consolas, "Liberation Mono", monospace; }
     .key { fill: #9cb9ff; font-weight: 700; }
     .reveal { animation: rise 1280ms cubic-bezier(.2,.75,.2,1) both; animation-delay: var(--delay); }
     @keyframes rise { from { transform: translateY(29px); } to { transform: translateY(0); } }
