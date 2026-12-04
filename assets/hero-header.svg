@@ -1,6 +1,7 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="245" viewBox="0 0 800 245" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="245" viewBox="0 0 800 245" role="img" aria-labelledby="title description">
   <title id="title">Aba Ibrahim</title>
   <desc id="description">Software Engineer and Motion and Graphics Designer, based in Purwokerto, Indonesia.</desc>
+  <style>.reveal{animation:rise 750ms cubic-bezier(.2,.75,.2,1) both;animation-delay:var(--delay,0ms)}@keyframes rise{from{transform:translateY(var(--rise,28px)) }to{transform:translateY(0)}}@media(prefers-reduced-motion:reduce){.reveal{animation:none}}</style>
   <defs>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M24 0H0V24" fill="none" stroke="#28354e" stroke-width="1"/>
@@ -17,9 +18,9 @@
     <path fill="#e8ff65" d="M588 170h56v36h-56z"/>
     <path d="M602 188h28m-14-10v20" stroke="#11192d" stroke-width="3"/>
     <circle cx="738" cy="202" r="11" fill="#e8ff65"/>
-    <text x="40" y="54" fill="#e8ff65" font-family="Consolas,monospace" font-size="20" font-weight="700">@lybaimm</text>
-    <text x="36" y="124" fill="#f5f7ff" font-family="Segoe UI,Arial,sans-serif" font-size="67" font-weight="700" letter-spacing="-3">Aba Ibrahim</text>
-    <text x="40" y="165" fill="#f5f7ff" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="600">Software Engineer</text>
-    <text x="40" y="193" fill="#bfcceb" font-family="Segoe UI,Arial,sans-serif" font-size="22">Motion &amp; Graphics Designer</text>
+    <g clip-path="url(#hero-line-54)"><clipPath id="hero-line-54"><rect x="0" y="31" width="550" height="28"/></clipPath><text class="reveal" style="--delay:0ms;--rise:32px" x="40" y="54" fill="#e8ff65" font-family="Consolas,monospace" font-size="20" font-weight="700">@lybaimm</text></g>
+    <g clip-path="url(#hero-line-124)"><clipPath id="hero-line-124"><rect x="0" y="65" width="550" height="66"/></clipPath><text class="reveal" style="--delay:100ms;--rise:70px" x="36" y="124" fill="#f5f7ff" font-family="Segoe UI,Arial,sans-serif" font-size="67" font-weight="700" letter-spacing="-3">Aba Ibrahim</text></g>
+    <g clip-path="url(#hero-line-165)"><clipPath id="hero-line-165"><rect x="0" y="144" width="550" height="25"/></clipPath><text class="reveal" style="--delay:180ms;--rise:29px" x="40" y="165" fill="#f5f7ff" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="600">Software Engineer</text></g>
+    <g clip-path="url(#hero-line-193)"><clipPath id="hero-line-193"><rect x="0" y="172" width="550" height="25"/></clipPath><text class="reveal" style="--delay:245ms;--rise:29px" x="40" y="193" fill="#bfcceb" font-family="Segoe UI,Arial,sans-serif" font-size="22">Motion &amp; Graphics Designer</text></g>
   </g>
 </svg>

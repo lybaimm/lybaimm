@@ -1,37 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 130" width="600" height="130" role="img" aria-label="About Aba Ibrahim">
-  <defs>
-    <style>
-      .line {
-        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-        font-size: 14px;
-        font-weight: 400;
-        fill: #8b949e;
-      }
-      .em {
-        font-weight: 500;
-        fill: #e6edf3;
-      }
-      .l1 { opacity: 0; animation: fadeIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.15s forwards; }
-      .l2 { opacity: 0; animation: fadeIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.35s forwards; }
-      .l3 { opacity: 0; animation: fadeIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.55s forwards; }
-      @media (prefers-color-scheme: light) {
-        .line { fill: #656d76; }
-        .em { fill: #1f2328; }
-      }
-      @keyframes fadeIn {
-        from { opacity: 0; transform: translateY(8px); }
-        to { opacity: 1; transform: translateY(0); }
-      }
-    </style>
-  </defs>
-
-  <text class="line l1" x="300" y="34" text-anchor="middle">
-    Based in <tspan class="em">Purwokerto, Indonesia</tspan> — crafting software and visual work.
-  </text>
-  <text class="line l2" x="300" y="66" text-anchor="middle">
-    Focused on clean architecture, web applications, and motion design.
-  </text>
-  <text class="line l3" x="300" y="98" text-anchor="middle">
-    Working with <tspan class="em">Python, C/C++, PHP, MySQL, JS, React</tspan>, and <tspan class="em">Figma</tspan>.
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="112" viewBox="0 0 570 112">
+<style>.reveal{animation:rise 750ms cubic-bezier(.2,.75,.2,1) both;animation-delay:var(--delay,0ms)}@keyframes rise{from{transform:translateY(var(--rise,28px)) }to{transform:translateY(0)}}@media(prefers-reduced-motion:reduce){.reveal{animation:none}}text{fill:#1f2328;font-family:Segoe UI,Arial,sans-serif}@media(prefers-color-scheme:dark){text{fill:#e6edf3}}</style>
+<g clip-path="url(#line20)"><clipPath id="line20"><rect x="0" y="-1" width="570" height="25"/></clipPath><text class="reveal" style="--delay:100ms;--rise:28px" x="285" y="20" text-anchor="middle" font-size="17">I’m Aba, a software engineer and motion &amp; graphics designer</text></g>
+<g clip-path="url(#line46)"><clipPath id="line46"><rect x="0" y="25" width="570" height="25"/></clipPath><text class="reveal" style="--delay:195ms;--rise:28px" x="285" y="46" text-anchor="middle" font-size="17">based in Purwokerto, Indonesia.</text></g>
+<g clip-path="url(#line72)"><clipPath id="line72"><rect x="0" y="51" width="570" height="25"/></clipPath><text class="reveal" style="--delay:290ms;--rise:28px" x="285" y="72" text-anchor="middle" font-size="17">I build web apps for everyday workflows, from tracking savings</text></g>
+<g clip-path="url(#line98)"><clipPath id="line98"><rect x="0" y="77" width="570" height="25"/></clipPath><text class="reveal" style="--delay:385ms;--rise:28px" x="285" y="98" text-anchor="middle" font-size="17">to organizing client follow-ups. I also work in motion and visual design.</text></g>
 </svg>

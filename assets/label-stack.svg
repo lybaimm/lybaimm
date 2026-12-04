@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="38" viewBox="0 0 260 38">
+<style>.reveal{animation:rise 750ms cubic-bezier(.2,.75,.2,1) both;animation-delay:var(--delay,0ms)}@keyframes rise{from{transform:translateY(var(--rise,28px)) }to{transform:translateY(0)}}@media(prefers-reduced-motion:reduce){.reveal{animation:none}}text{fill:#1f2328;font-family:Segoe UI,Arial,sans-serif}@media(prefers-color-scheme:dark){text{fill:#e6edf3}}</style>
+<g clip-path="url(#line28)"><clipPath id="line28"><rect x="0" y="2" width="260" height="30"/></clipPath><text class="reveal" style="--delay:70ms;--rise:33px" x="130" y="28" text-anchor="middle" font-size="23" font-weight="700">Stack &amp; tools</text></g>
+</svg>
