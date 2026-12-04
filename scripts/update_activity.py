@@ -45,12 +45,23 @@ def counter(value, x):
     return "\n".join(frames)
 
 
+def flame_ring(x):
+    return f'''<g transform="translate({x - 260} 0)">
+<circle cx="260" cy="80" r="44" fill="none" stroke="#ffad2d" stroke-opacity=".23" stroke-width="5"/>
+<circle class="ring" cx="260" cy="80" r="44" pathLength="100" transform="rotate(-90 260 80)" fill="none" stroke="url(#heat)" stroke-width="5" stroke-linecap="round"/>
+<g class="flame">
+  <path d="M263 8c1 8 9 12 9 21a12 12 0 1 1-24 0c0-5 3-9 7-12-1 5 1 7 3 8-1-6 3-10 5-17Z" fill="url(#heat)"/>
+  <path d="M260 26c2 4 5 6 5 10a5 5 0 1 1-10 0c0-3 2-6 5-10Z" fill="#fff09b"/>
+</g>
+</g>'''
+
+
 def render(metrics):
     description = escape(". ".join(f"{label}: {value}" for value, label, _ in metrics))
     columns = []
     for x, (value, label, date) in zip((90, 260, 430), metrics):
         columns.append(
-            f'{counter(value, x)}\n'
+            f'{flame_ring(x)}\n{counter(value, x)}\n'
             f'<text class="label" x="{x}" y="151">{escape(label)}</text>\n'
             f'<text class="date" x="{x}" y="175">{escape(date)}</text>'
         )
@@ -83,12 +94,6 @@ def render(metrics):
     .frame {{ display: none; }} .final,.label,.date,.ring,.flame {{ animation: none; }}
   }}
 </style>
-<circle cx="260" cy="80" r="44" fill="none" stroke="#ffad2d" stroke-opacity=".23" stroke-width="5"/>
-<circle class="ring" cx="260" cy="80" r="44" pathLength="100" transform="rotate(-90 260 80)" fill="none" stroke="url(#heat)" stroke-width="5" stroke-linecap="round"/>
-<g class="flame">
-  <path d="M263 8c1 8 9 12 9 21a12 12 0 1 1-24 0c0-5 3-9 7-12-1 5 1 7 3 8-1-6 3-10 5-17Z" fill="url(#heat)"/>
-  <path d="M260 26c2 4 5 6 5 10a5 5 0 1 1-10 0c0-3 2-6 5-10Z" fill="#fff09b"/>
-</g>
 {chr(10).join(columns)}
 </svg>
 '''
