@@ -1,7 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="570" height="112" viewBox="0 0 570 112">
-<style>.reveal{animation:rise 750ms cubic-bezier(.2,.75,.2,1) both;animation-delay:var(--delay,0ms)}@keyframes rise{from{transform:translateY(var(--rise,28px)) }to{transform:translateY(0)}}@media(prefers-reduced-motion:reduce){.reveal{animation:none}}text{fill:#1f2328;font-family:Segoe UI,Arial,sans-serif}@media(prefers-color-scheme:dark){text{fill:#e6edf3}}</style>
-<g clip-path="url(#line20)"><clipPath id="line20"><rect x="0" y="-1" width="570" height="25"/></clipPath><text class="reveal" style="--delay:100ms;--rise:28px" x="285" y="20" text-anchor="middle" font-size="17">I’m Aba, a software engineer and motion &amp; graphics designer</text></g>
-<g clip-path="url(#line46)"><clipPath id="line46"><rect x="0" y="25" width="570" height="25"/></clipPath><text class="reveal" style="--delay:195ms;--rise:28px" x="285" y="46" text-anchor="middle" font-size="17">based in Purwokerto, Indonesia.</text></g>
-<g clip-path="url(#line72)"><clipPath id="line72"><rect x="0" y="51" width="570" height="25"/></clipPath><text class="reveal" style="--delay:290ms;--rise:28px" x="285" y="72" text-anchor="middle" font-size="17">I build web apps for everyday workflows, from tracking savings</text></g>
-<g clip-path="url(#line98)"><clipPath id="line98"><rect x="0" y="77" width="570" height="25"/></clipPath><text class="reveal" style="--delay:385ms;--rise:28px" x="285" y="98" text-anchor="middle" font-size="17">to organizing client follow-ups. I also work in motion and visual design.</text></g>
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="570" height="187" viewBox="0 0 570 187" role="img" aria-labelledby="title">
+  <title id="title">About Aba Ibrahim</title>
+  <defs>
+    <clipPath id="row0"><rect x="20" y="28" width="530" height="28"/></clipPath>
+    <clipPath id="row1"><rect x="20" y="57" width="530" height="28"/></clipPath>
+    <clipPath id="row2"><rect x="20" y="86" width="530" height="28"/></clipPath>
+    <clipPath id="row3"><rect x="20" y="115" width="530" height="28"/></clipPath>
+    <clipPath id="row4"><rect x="20" y="144" width="530" height="28"/></clipPath>
+  </defs>
+  <style>
+    text { fill: #e6eeff; font: 19px Consolas, "Liberation Mono", monospace; }
+    .key { fill: #9cb9ff; font-weight: 700; }
+    .reveal { animation: rise 750ms cubic-bezier(.2,.75,.2,1) both; animation-delay: var(--delay); }
+    @keyframes rise { from { transform: translateY(29px); } to { transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { .reveal { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="568" height="185" rx="12" fill="#101a30" stroke="#557af0" stroke-width="2"/>
+  <path d="M2 19h566" stroke="#344d9c"/>
+  <circle cx="18" cy="10" r="3" fill="#afc3ff"/>
+  <circle cx="30" cy="10" r="3" fill="#7699ff"/>
+  <circle cx="42" cy="10" r="3" fill="#5179ef"/>
+  <g clip-path="url(#row0)"><text class="reveal" style="--delay:0ms" x="22" y="49"><tspan class="key">name:</tspan><tspan x="146">Aba Ibrahim</tspan></text></g>
+  <g clip-path="url(#row1)"><text class="reveal" style="--delay:95ms" x="22" y="78"><tspan class="key">location:</tspan><tspan x="146">Purwokerto, Indonesia</tspan></text></g>
+  <g clip-path="url(#row2)"><text class="reveal" style="--delay:190ms" x="22" y="107"><tspan class="key">role:</tspan><tspan x="146">Software Engineer</tspan></text></g>
+  <g clip-path="url(#row3)"><text class="reveal" style="--delay:285ms" x="22" y="136"><tspan class="key">design:</tspan><tspan x="146">Motion &amp; Graphics Design</tspan></text></g>
+  <g clip-path="url(#row4)"><text class="reveal" style="--delay:380ms" x="22" y="165"><tspan class="key">work:</tspan><tspan x="146">Web apps for everyday workflows</tspan></text></g>
 </svg>
