@@ -1,7 +1,7 @@
 <div align="center">
 
 <p>
-  <img src="./assets/hero-header.svg" alt="Aba Ibrahim Akbar, Software Engineer and Motion &amp; Graphics Designer" width="560">
+  <img src="./assets/hero-header.svg" alt="Aba Ibrahim, Software Engineer and Motion &amp; Graphics Designer" width="560">
 </p>
 
 <p>
