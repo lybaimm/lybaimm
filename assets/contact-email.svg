@@ -1,6 +1,6 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="86" height="34" viewBox="0 0 86 34">
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="34" viewBox="0 0 86 34">
   <style>
-    .reveal{animation:rise 750ms cubic-bezier(.2,.75,.2,1) 140ms both}
+    .reveal{animation:rise 1280ms cubic-bezier(.2,.75,.2,1) 280ms both}
     @keyframes rise{from{transform:translateY(28px)}to{transform:translateY(0)}}
     @media(prefers-reduced-motion:reduce){.reveal{animation:none}}
   </style>

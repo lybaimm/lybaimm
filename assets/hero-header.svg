@@ -10,7 +10,7 @@
     text { fill: #1f2328; font-family: "Segoe UI", Arial, sans-serif; }
     .secondary { fill: #59636e; }
     .handle { fill: #2452cc; }
-    .reveal { animation: rise 780ms cubic-bezier(.2,.75,.2,1) both; animation-delay: var(--delay); }
+    .reveal { animation: rise 1280ms cubic-bezier(.2,.75,.2,1) both; animation-delay: var(--delay); }
     @keyframes rise { from { transform: translateY(var(--rise)); } to { transform: translateY(0); } }
     @media (prefers-color-scheme: dark) {
       text { fill: #e6edf3; }
@@ -23,9 +23,9 @@
     <text class="reveal handle" style="--rise:34px;--delay:0ms" x="280" y="29" text-anchor="middle" font-size="18" font-weight="600">@lybaimm</text>
   </g>
   <g clip-path="url(#name)">
-    <text class="reveal" style="--rise:76px;--delay:105ms" x="280" y="99" text-anchor="middle" font-size="62" font-weight="700" letter-spacing="-2">Aba Ibrahim</text>
+    <text class="reveal" style="--rise:76px;--delay:210ms" x="280" y="99" text-anchor="middle" font-size="62" font-weight="700" letter-spacing="-2">Aba Ibrahim</text>
   </g>
   <g clip-path="url(#role)">
-    <text class="reveal secondary" style="--rise:33px;--delay:210ms" x="280" y="139" text-anchor="middle" font-size="19">Software Engineer · Motion &amp; Graphics Designer</text>
+    <text class="reveal secondary" style="--rise:33px;--delay:420ms" x="280" y="139" text-anchor="middle" font-size="19">Software Engineer · Motion &amp; Graphics Designer</text>
   </g>
 </svg>
