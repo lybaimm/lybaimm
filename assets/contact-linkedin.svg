@@ -8,6 +8,6 @@
   <rect x="1" y="1" width="106" height="32" rx="8" fill="#2758ff"/>
   <g clip-path="url(#label)"><g class="reveal">
     <g transform="translate(11 8.5)"><rect x="1" y="1" width="15" height="15" rx="2" fill="#fff"/><path fill="#2758ff" d="M4 7h2v6H4zm1-3.3a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2zM7.6 7h1.9v.8c.4-.65 1-.95 1.85-.95 1.6 0 2.25.95 2.25 2.6V13h-2V9.9c0-.9-.3-1.25-.95-1.25-.67 0-1.05.47-1.05 1.25V13h-2z"/></g>
-    <text x="35" y="22" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">LinkedIn</text>
+    <text x="35" y="22" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">LinkedIn</text>
   </g></g>
 </svg>
