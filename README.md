@@ -20,14 +20,13 @@
 <h2 align="center"><img src="./assets/label-stack.svg" alt="Stack" width="260" height="38"></h2>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,php,mysql,python,cpp,c&amp;perline=6" alt="HTML, CSS, JavaScript, React, PHP, MySQL, Python, C++, and C" width="288">
+  <img src="./assets/stack-pop.svg" alt="HTML, CSS, JavaScript, React, PHP, MySQL, Python, C++, and C" width="292">
 </p>
 
 <h2 align="center"><img src="./assets/label-tools.svg" alt="Tools" width="260" height="38"></h2>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=figma,vscode,github" alt="Figma, VS Code, and GitHub" height="34">
-  <img src="./assets/antigravity-icon.svg" alt="Antigravity" height="34">
+  <img src="./assets/tools-pop.svg" alt="Figma, VS Code, GitHub, and Antigravity" width="164">
 </p>
 
 <h2 align="center"><img src="./assets/label-activity.svg" alt="GitHub activity" width="260" height="38"></h2>
