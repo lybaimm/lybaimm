@@ -1,57 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 175" width="800" height="175" role="img" aria-label="Aba Ibrahim - Software Engineer and Motion &amp; Graphics Designer">
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="245" viewBox="0 0 800 245" role="img" aria-labelledby="title description">
+  <title id="title">Aba Ibrahim</title>
+  <desc id="description">Software Engineer and Motion and Graphics Designer, based in Purwokerto, Indonesia.</desc>
   <defs>
-    <style>
-      .name {
-        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-        font-size: 34px;
-        font-weight: 600;
-        letter-spacing: -0.5px;
-        fill: #e6edf3;
-        opacity: 0;
-        animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.1s forwards;
-      }
-      .role {
-        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-        font-size: 15px;
-        font-weight: 400;
-        letter-spacing: 0.2px;
-        fill: #8b949e;
-        opacity: 0;
-        animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.3s forwards;
-      }
-      .rule {
-        fill: #30363d;
-        transform-origin: 400px 104px;
-        transform: scaleX(0);
-        opacity: 0;
-        animation: expand 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.45s forwards;
-      }
-      .tagline {
-        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-        font-size: 14px;
-        font-weight: 400;
-        fill: #8b949e;
-        opacity: 0;
-        animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.6s forwards;
-      }
-      @media (prefers-color-scheme: light) {
-        .name { fill: #1f2328; }
-        .role, .tagline { fill: #656d76; }
-        .rule { fill: #d0d7de; }
-      }
-      @keyframes fadeUp {
-        from { opacity: 0; transform: translateY(10px); }
-        to { opacity: 1; transform: translateY(0); }
-      }
-      @keyframes expand {
-        from { opacity: 0; transform: scaleX(0); }
-        to { opacity: 1; transform: scaleX(1); }
-      }
-    </style>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#28354e" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="800" height="245" rx="18"/></clipPath>
   </defs>
-
-  <text class="name" x="400" y="54" text-anchor="middle">Aba Ibrahim</text>
-  <text class="role" x="400" y="82" text-anchor="middle">Software Engineer · Motion &amp; Graphics Designer</text>
-  <rect class="rule" x="376" y="103" width="48" height="1" />
-  <text class="tagline" x="400" y="134" text-anchor="middle">Building reliable software and clean visual experiences.</text>
+  <g clip-path="url(#frame)">
+    <path fill="#11192d" d="M0 0h800v245H0z"/>
+    <path fill="url(#grid)" d="M550 0h250v245H550z"/>
+    <path d="M550 0v245" stroke="#34415b"/>
+    <path fill="#2758ff" d="M624 39h137v137H624z"/>
+    <path fill="none" stroke="#a6b7ff" d="M614 29h137v137H614z"/>
+    <path d="m626 129 33-49 31 45 49-76M714 49h25v25" fill="none" stroke="#e8ff65" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <path fill="#e8ff65" d="M588 170h56v36h-56z"/>
+    <path d="M602 188h28m-14-10v20" stroke="#11192d" stroke-width="3"/>
+    <circle cx="738" cy="202" r="11" fill="#e8ff65"/>
+    <text x="40" y="54" fill="#e8ff65" font-family="Consolas,monospace" font-size="20" font-weight="700">@lybaimm</text>
+    <text x="36" y="124" fill="#f5f7ff" font-family="Segoe UI,Arial,sans-serif" font-size="67" font-weight="700" letter-spacing="-3">Aba Ibrahim</text>
+    <text x="40" y="165" fill="#f5f7ff" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="600">Software Engineer</text>
+    <text x="40" y="193" fill="#bfcceb" font-family="Segoe UI,Arial,sans-serif" font-size="22">Motion &amp; Graphics Designer</text>
+  </g>
 </svg>
