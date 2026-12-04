@@ -1,26 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="245" viewBox="0 0 800 245" role="img" aria-labelledby="title description">
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="277" viewBox="0 0 800 277" role="img" aria-labelledby="title description">
   <title id="title">Aba Ibrahim</title>
-  <desc id="description">Software Engineer and Motion and Graphics Designer, based in Purwokerto, Indonesia.</desc>
-  <style>.reveal{animation:rise 750ms cubic-bezier(.2,.75,.2,1) both;animation-delay:var(--delay,0ms)}@keyframes rise{from{transform:translateY(var(--rise,28px)) }to{transform:translateY(0)}}@media(prefers-reduced-motion:reduce){.reveal{animation:none}}</style>
+  <desc id="description">Software Engineer and Motion &amp; Graphics Designer.</desc>
   <defs>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" fill="none" stroke="#28354e" stroke-width="1"/>
+    <clipPath id="frame"><rect width="800" height="277" rx="20"/></clipPath>
+    <clipPath id="handle"><rect x="0" y="42" width="800" height="32"/></clipPath>
+    <clipPath id="name"><rect x="0" y="82" width="800" height="88"/></clipPath>
+    <clipPath id="role"><rect x="0" y="181" width="800" height="30"/></clipPath>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#6d8bff"/>
     </pattern>
-    <clipPath id="frame"><rect width="800" height="245" rx="18"/></clipPath>
   </defs>
+  <style>
+    .reveal { animation: rise 780ms cubic-bezier(.2,.75,.2,1) both; animation-delay: var(--delay); }
+    @keyframes rise { from { transform: translateY(var(--rise)); } to { transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { .reveal { animation: none; } }
+  </style>
   <g clip-path="url(#frame)">
-    <path fill="#11192d" d="M0 0h800v245H0z"/>
-    <path fill="url(#grid)" d="M550 0h250v245H550z"/>
-    <path d="M550 0v245" stroke="#34415b"/>
-    <path fill="#2758ff" d="M624 39h137v137H624z"/>
-    <path fill="none" stroke="#a6b7ff" d="M614 29h137v137H614z"/>
-    <path d="m626 129 33-49 31 45 49-76M714 49h25v25" fill="none" stroke="#e8ff65" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
-    <path fill="#e8ff65" d="M588 170h56v36h-56z"/>
-    <path d="M602 188h28m-14-10v20" stroke="#11192d" stroke-width="3"/>
-    <circle cx="738" cy="202" r="11" fill="#e8ff65"/>
-    <g clip-path="url(#hero-line-54)"><clipPath id="hero-line-54"><rect x="0" y="31" width="550" height="28"/></clipPath><text class="reveal" style="--delay:0ms;--rise:32px" x="40" y="54" fill="#e8ff65" font-family="Consolas,monospace" font-size="20" font-weight="700">@lybaimm</text></g>
-    <g clip-path="url(#hero-line-124)"><clipPath id="hero-line-124"><rect x="0" y="65" width="550" height="66"/></clipPath><text class="reveal" style="--delay:100ms;--rise:70px" x="36" y="124" fill="#f5f7ff" font-family="Segoe UI,Arial,sans-serif" font-size="67" font-weight="700" letter-spacing="-3">Aba Ibrahim</text></g>
-    <g clip-path="url(#hero-line-165)"><clipPath id="hero-line-165"><rect x="0" y="144" width="550" height="25"/></clipPath><text class="reveal" style="--delay:180ms;--rise:29px" x="40" y="165" fill="#f5f7ff" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="600">Software Engineer</text></g>
-    <g clip-path="url(#hero-line-193)"><clipPath id="hero-line-193"><rect x="0" y="172" width="550" height="25"/></clipPath><text class="reveal" style="--delay:245ms;--rise:29px" x="40" y="193" fill="#bfcceb" font-family="Segoe UI,Arial,sans-serif" font-size="22">Motion &amp; Graphics Designer</text></g>
+    <path fill="#142553" d="M0 0h800v277H0z"/>
+    <path fill="url(#dots)" opacity=".42" d="M0 0h800v277H0z"/>
+    <path fill="#2147d8" d="M0 0h174L0 174zm800 277H626l174-174z"/>
+    <path fill="none" stroke="#7793ff" stroke-width="1.5" d="M16 16h768v245H16zM16 232 232 16m336 245L784 45"/>
+    <path fill="#e8ff65" d="M52 215h38v6H52zm16-16h6v38h-6zm638-159h38v6h-38zm16-16h6v38h-6z"/>
+    <rect x="155" y="32" width="490" height="213" rx="14" fill="#11192d" stroke="#6d8bff" stroke-width="1.5"/>
+    <path d="M281 224h238" stroke="#6d8bff" stroke-width="1.5"/>
+    <circle cx="400" cy="224" r="4" fill="#e8ff65"/>
+    <g clip-path="url(#handle)">
+      <text class="reveal" style="--rise:32px;--delay:0ms" x="400" y="66" text-anchor="middle" fill="#e8ff65" font-family="Consolas,monospace" font-size="19" font-weight="700" letter-spacing="2">@lybaimm</text>
+    </g>
+    <g clip-path="url(#name)">
+      <text class="reveal" style="--rise:86px;--delay:105ms" x="400" y="151" text-anchor="middle" fill="#f5f7ff" font-family="Segoe UI,Arial,sans-serif" font-size="69" font-weight="700" letter-spacing="-2">Aba Ibrahim</text>
+    </g>
+    <g clip-path="url(#role)">
+      <text class="reveal" style="--rise:32px;--delay:210ms" x="400" y="201" text-anchor="middle" fill="#d6e0ff" font-family="Segoe UI,Arial,sans-serif" font-size="19">Software Engineer · Motion &amp; Graphics Designer</text>
+    </g>
   </g>
 </svg>
