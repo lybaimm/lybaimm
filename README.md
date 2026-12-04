@@ -1,4 +1,6 @@
-﻿<p align="center">
+<div align="center">
+
+<p align="center">
   <img src="./assets/hero-header.svg" alt="Aba Ibrahim, Software Engineer and Motion &amp; Graphics Designer" width="800">
 </p>
 
@@ -21,7 +23,7 @@ I’m Aba, a software engineer and motion & graphics designer based in Purwokert
 
 ## Stack & tools
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,php,mysql,python,cpp,c,figma,vscode,github&amp;perline=6" alt="HTML, CSS, JavaScript, React, PHP, MySQL, Python, C++, C, Figma, VS Code, and GitHub" width="288">
   <img src="./assets/antigravity-icon.svg" alt="Antigravity" height="34">
 </p>
@@ -31,3 +33,5 @@ I’m Aba, a software engineer and motion & graphics designer based in Purwokert
 <a href="https://github.com/lybaimm?tab=overview">
   <img src="https://streak-stats.demolab.com/?user=lybaimm&amp;theme=transparent&amp;hide_border=true" alt="Aba Ibrahim’s GitHub contribution streak" width="495">
 </a>
+
+</div>
